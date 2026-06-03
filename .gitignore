@@ -1,0 +1,8 @@
+.next/
+node_modules/
+out/
+dist/
+*.tsbuildinfo
+conversation_export_portfolio_planning.pdf
+stitch_ai_visual_hybrid_portfolio (1)/
+摄影/

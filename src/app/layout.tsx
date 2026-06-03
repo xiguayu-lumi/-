@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Your Name | Portfolio",
+  title: "廖光煜 | 个人作品集",
   description:
-    "风景园林背景的视觉与 AI 应用实践者，关注 AIGC、内容体验与创意产品。",
+    "白色杂志式的个人简历与作品集页面，适合风景园林背景的 AI 视觉与内容实践者。",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

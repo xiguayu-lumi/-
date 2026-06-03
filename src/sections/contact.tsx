@@ -4,9 +4,9 @@ import { SectionHeading } from "@/components/section-heading";
 import { contactItems } from "@/data/profile";
 
 const iconMap = {
-  "邮箱": Mail,
-  "GitHub": Code2,
-  "作品链接": Link2,
+  Email: Mail,
+  Behance: Link2,
+  Instagram: Code2,
 } as const;
 
 export function ContactSection() {
@@ -15,13 +15,14 @@ export function ContactSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title="Contact"
-          description="所有链接和二维码都留好了占位，后续你只需要替换文字和真实地址。"
+          description="联系方式和二位码都留好了，后续你只需要替换文字和真实地址。"
         />
 
         <div className="mt-8 grid gap-4 lg:grid-cols-[1.3fr_0.7fr]">
           <div className="grid gap-4">
             {contactItems.map((item) => {
-              const Icon = iconMap[item.label];
+              const Icon =
+                iconMap[item.label as keyof typeof iconMap] ?? QrCode;
 
               return (
                 <a

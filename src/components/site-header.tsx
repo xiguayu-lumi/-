@@ -1,9 +1,9 @@
 const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Works", href: "#works" },
-  { label: "Skills", href: "#skills" },
-  { label: "Resume", href: "#resume" },
-  { label: "Contact", href: "#contact" },
+  { label: "简介", href: "#about" },
+  { label: "作品", href: "#works" },
+  { label: "能力", href: "#skills" },
+  { label: "简历", href: "#resume" },
+  { label: "联系", href: "#contact" },
 ];
 
 export function SiteHeader() {
@@ -12,10 +12,10 @@ export function SiteHeader() {
       <div className="mx-auto flex w-full max-w-7xl flex-col items-start gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <a href="#home" className="min-w-0">
           <div className="text-sm font-semibold tracking-tight text-foreground">
-            Your Name
+            廖光煜
           </div>
           <div className="text-xs text-muted-foreground">
-            AI × Visual × Product Thinking
+            AI × 视觉 × 产品思维
           </div>
         </a>
 

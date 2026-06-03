@@ -1,29 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:wght@300..800&display=swap");
 @import "tailwindcss";
 
 :root {
-  --background: #f4f7fb;
-  --foreground: #0f172a;
-  --muted-foreground: #64748b;
-  --surface: rgba(255, 255, 255, 0.82);
-  --surface-strong: #ffffff;
-  --border: rgba(15, 23, 42, 0.09);
-  --accent: #0f766e;
-  --accent-strong: #0b5f57;
-  --accent-soft: #dff4f1;
+  --background: #f9f9f8;
+  --foreground: #181916;
+  --muted-foreground: #595b56;
+  --paper: #f9f9f8;
+  --paper-soft: #f1f1ed;
+  --paper-strong: #ffffff;
+  --ink: #181916;
+  --ink-muted: #595b56;
+  --line: #d6d4cd;
+  --panel-dark: #141513;
+  --font-garamond: "EB Garamond", "Times New Roman", serif;
+  --font-hanken: "Hanken Grotesk", "Inter", "Segoe UI", sans-serif;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-muted-foreground: var(--muted-foreground);
-  --color-surface: var(--surface);
-  --color-surface-strong: var(--surface-strong);
-  --color-border: var(--border);
-  --color-accent: var(--accent);
-  --color-accent-strong: var(--accent-strong);
-  --color-accent-soft: var(--accent-soft);
-  --font-sans:
-    "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --color-paper: var(--paper);
+  --color-paper-soft: var(--paper-soft);
+  --color-paper-strong: var(--paper-strong);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-panel-dark: var(--panel-dark);
+  --font-sans: var(--font-hanken);
+  --font-serif: var(--font-garamond);
 }
 
 * {
@@ -34,13 +39,28 @@ html {
   scroll-behavior: smooth;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
 body {
   margin: 0;
   min-height: 100vh;
-  background:
-    linear-gradient(180deg, #f8fbff 0%, #f4f7fb 44%, #eef3f9 100%);
+  background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+  position: relative;
+  z-index: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 a {
@@ -49,5 +69,80 @@ a {
 }
 
 ::selection {
-  background: rgba(15, 118, 110, 0.18);
+  background: rgba(24, 25, 22, 0.12);
+}
+
+.reveal-section {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal-section.is-visible {
+  animation: section-enter 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section,
+  .reveal-section.is-visible,
+  .hero-stagger,
+  .hero-stagger.is-visible {
+    opacity: 1;
+    transform: none;
+    animation: none !important;
+    transition: none;
+    will-change: auto;
+  }
+
+  .hero-stagger,
+  .hero-stagger.is-visible,
+  .hero-ticker {
+    animation: none !important;
+  }
+}
+
+.hero-stagger {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: hero-enter 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: opacity, transform;
+}
+
+@keyframes hero-enter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes section-enter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-ticker {
+  animation: hero-ticker 28s linear infinite;
+}
+
+@keyframes hero-ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif), "Songti SC", "STSong", serif;
+}
+
+.font-body {
+  font-family: var(--font-sans), "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
 }

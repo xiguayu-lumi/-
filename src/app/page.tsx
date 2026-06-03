@@ -1,23 +1,29 @@
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
-import { AboutSection } from "@/sections/about";
-import { ContactSection } from "@/sections/contact";
-import { HeroSection } from "@/sections/hero";
-import { ResumeSection } from "@/sections/resume";
-import { SkillsSection } from "@/sections/skills";
-import { WorksSection } from "@/sections/works";
+import { ContactCTA } from "@/components/portfolio/contact-cta";
+import { FeaturedWebApp } from "@/components/portfolio/featured-web-app";
+import { Footer } from "@/components/portfolio/footer";
+import { Hero } from "@/components/portfolio/hero";
+import { Navbar } from "@/components/portfolio/navbar";
+import { PhotographyGallery } from "@/components/portfolio/photography-gallery";
+import { ProfileSnapshot } from "@/components/portfolio/profile-snapshot";
+import { ScrollReveal } from "@/components/portfolio/scroll-reveal";
+import { SelectedWorks } from "@/components/portfolio/selected-works";
+import { Skills } from "@/components/portfolio/skills";
+import { Timeline } from "@/components/portfolio/timeline";
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen">
-      <SiteHeader />
-      <HeroSection />
-      <AboutSection />
-      <WorksSection />
-      <SkillsSection />
-      <ResumeSection />
-      <ContactSection />
-      <SiteFooter />
+    <main className="min-h-screen overflow-x-hidden bg-paper text-ink">
+      <Navbar />
+      <ScrollReveal />
+      <Hero />
+      <ProfileSnapshot />
+      <FeaturedWebApp />
+      <SelectedWorks />
+      <PhotographyGallery />
+      <Skills />
+      <Timeline />
+      <ContactCTA />
+      <Footer />
     </main>
   );
 }

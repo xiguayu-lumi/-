@@ -10,6 +10,7 @@
 - `src/sections/`：首页各个大区块组件。
 - `src/data/`：项目数据、时间线数据、技能数据等内容源。
 - `public/`：静态资源与后续图片文件。
+- `public/images/photography/`：作品集网页使用的摄影拼贴图，沿用原始导出文件名，方便回溯到 `摄影/output/collages/` 源文件。
 
 ## 命名约定
 - 组件文件使用 `PascalCase.tsx`。

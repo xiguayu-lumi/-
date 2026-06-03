@@ -1,113 +1,250 @@
+export type NavItem = {
+  label: string;
+  href: string;
+};
+
+export type SnapshotCard = {
+  label: string;
+  title: string;
+  detail: string;
+};
+
+export type HeroTag = {
+  label: string;
+};
+
+export type HeroService = {
+  label: string;
+};
+
+export type CollageItem = {
+  label: string;
+  title: string;
+  detail: string;
+  variant: "rings" | "stripes" | "browser";
+};
+
+export type ContactLink = {
+  label: string;
+  href: string;
+  value: string;
+};
+
+export const brandName = "廖光煜";
+
+export const navItems: NavItem[] = [
+  { label: "简介", href: "#profile" },
+  { label: "项目", href: "#featured-web-app" },
+  { label: "作品", href: "#selected-works" },
+  { label: "能力", href: "#skills" },
+  { label: "时间线", href: "#timeline" },
+  { label: "联系", href: "#contact" },
+];
+
+export const heroHeadline = "AI × 视觉 ×\n产品作品集";
+
+export const heroRole =
+  "风景园林学生 / AI 辅助创作者 / 视觉思考者";
+
+export const heroSummary =
+  "风景园林背景的视觉与 AI 应用实践者，关注 AIGC、内容体验与创意产品。";
+
+export const heroTags: HeroTag[] = [
+  { label: "可实习6个月" },
+  { label: "目标岗位：AIGC / 产品运营 / 内容策略" },
+];
+
+export const heroServices: HeroService[] = [
+  { label: "AI Visual Direction" },
+  { label: "Creative Product" },
+  { label: "Editorial Layout" },
+  { label: "Storytelling" },
+];
+
+export const heroTickerItems = [
+  "LumiBook",
+  "AI Visual",
+  "Photography",
+  "Portfolio",
+  "Spatial Design",
+  "Content Strategy",
+];
+
+export const heroPortrait = "/images/photography/group-13_warm-portraits_4.png";
+
+export const heroPortraitAlt = "暖色光线人像摄影拼贴";
+
+export const heroCollage: CollageItem[] = [
+  {
+    label: "01",
+    title: "编辑性研究",
+    detail: "大量留白、环形结构与克制对比。",
+    variant: "rings",
+  },
+  {
+    label: "02",
+    title: "材料节奏",
+    detail: "纵向线条、层次色调与克制构图。",
+    variant: "stripes",
+  },
+  {
+    label: "03",
+    title: "网页原型",
+    detail: "紧凑浏览器框、产品逻辑与版式秩序。",
+    variant: "browser",
+  },
+];
+
+export const profileSnapshot: SnapshotCard[] = [
+  {
+    label: "教育",
+    title: "风景园林",
+    detail: "本科阶段训练，形成空间与视觉基础。",
+  },
+  {
+    label: "经历",
+    title: "视觉与内容策略",
+    detail: "AI 辅助创作、编辑式排版与沟通实践。",
+  },
+  {
+    label: "目标城市",
+    title: "上海 / 杭州 / 青岛",
+    detail: "可在这些城市寻找实习与初级机会。",
+  },
+  {
+    label: "兴趣",
+    title: "AIGC / 内容体验 / UI-UX",
+    detail: "把结构化思考和视觉叙事结合起来。",
+  },
+];
+
+export const contactSummary =
+  "希望做一个安静、准确、可替换内容的作品集。";
+
+export const contactEmail = "your.email@example.com";
+
+export const contactLinks: ContactLink[] = [
+  {
+    label: "领英",
+    value: "linkedin.com/in/yourname",
+    href: "https://www.linkedin.com",
+  },
+  {
+    label: "站点",
+    value: "behance.net/yourname",
+    href: "https://www.behance.net",
+  },
+  {
+    label: "社媒",
+    value: "@yourname",
+    href: "https://www.instagram.com",
+  },
+];
+
+// Backward-compatible exports for the previous section/component files.
 export const aboutCards = [
   {
     title: "风景园林",
-    description: "空间审美与方案表达",
+    description: "空间判断与编辑式排版",
     detail:
-      "本科训练让我熟悉图面组织、空间叙事和视觉层级，也让我习惯把复杂信息讲清楚。",
+      "专业训练让我学会组织视觉信息，把复杂内容整理成可读页面。",
   },
   {
-    title: "摄影",
-    description: "构图、光影、后期与视觉叙事",
+    title: "AI 视觉实践",
+    description: "提示词、筛选与视觉方向",
     detail:
-      "3 年摄影经验让我对画面节奏、色彩统一和主题表达有稳定的判断。",
+      "我把生成式工具当作视觉工作流的一部分，而不是跳过设计思考的捷径。",
   },
   {
-    title: "AI 工具",
-    description: "辅助视觉生成、内容生产与网页原型开发",
+    title: "产品思维",
+    description: "结构、流程与迭代",
     detail:
-      "我把 AI 当作表达和效率工具，用来做视觉实验、内容整理和网页原型探索。",
+      "搭建这个网站是在练习把模糊想法变成可复用的组件与内容结构。",
   },
   {
-    title: "教学经验",
-    description: "沟通、表达、用户理解与知识拆解",
+    title: "沟通表达",
+    description: "教学、写作与解释",
     detail:
-      "3 年家教和 2 年设计表达辅导让我更擅长拆解问题、组织表达并理解用户需求。",
+      "我重视把想法拆清楚，让别人不用额外解码也能理解。",
   },
-] as const;
+];
 
 export const skillGroups = [
   {
-    title: "AI & Creative Tools",
-    items: ["ChatGPT", "Claude", "Midjourney", "Figma", "Photoshop", "Notion"],
+    title: "AI 与创意工具",
+    items: ["ChatGPT", "Midjourney", "Stable Diffusion", "Figma"],
   },
   {
-    title: "Visual Design",
-    items: ["Layout", "Typography", "Color System", "Presentation", "Information Hierarchy"],
+    title: "视觉设计",
+    items: ["Layout", "Typography", "Color System", "Presentation"],
   },
   {
-    title: "Photography",
-    items: ["Composition", "Light", "Retouching", "Visual Storytelling", "Scene Observation"],
+    title: "摄影",
+    items: ["Composition", "Light", "Editing", "Storytelling"],
   },
   {
-    title: "Product & Web",
-    items: ["Content Structure", "UI Thinking", "Vibecoding", "Prototype", "Front-end Basics"],
+    title: "产品与网页",
+    items: ["Structure", "UI Thinking", "Front-end Basics", "Prototype"],
   },
   {
-    title: "Communication",
-    items: ["Teaching", "Problem Decomposition", "Expression", "User Understanding", "Presentation"],
+    title: "沟通表达",
+    items: ["Teaching", "Writing", "Decomposition", "User Understanding"],
   },
 ] as const;
 
 export const resumeSections = [
   {
-    title: "Education",
+    title: "教育",
     items: [
       {
-        period: "2021 - 2025",
+        period: "2022 - 2026",
         title: "沈阳建筑大学",
-        subtitle: "风景园林专业",
-        description: "在空间审美、方案表达和图面组织训练中建立基础能力。",
+        subtitle: "风景园林学士",
+        description:
+          "空间训练奠定了我对构图、顺序和视觉清晰度的理解。",
       },
     ],
   },
   {
-    title: "Projects",
+    title: "项目",
     items: [
       {
-        period: "2024 - 2025",
-        title: "独立 vibecoding 网页 App",
-        subtitle: "个人项目",
-        description: "从信息架构、页面搭建到内容迭代，练习把想法做成可运行网页。",
+        period: "2024 - 2026",
+        title: "独立网页应用项目",
+        subtitle: "个人作品集与实验",
+        description:
+          "把静态想法做成可访问页面，让我理解了可复用结构和迭代方式。",
       },
       {
-        period: "2024 - 2025",
-        title: "AI 视觉与内容实验",
-        subtitle: "视觉实验 / 作品集内容",
-        description: "持续练习 AIGC 视觉、封面设计与内容表达。",
+        period: "2024 - 2026",
+        title: "AI 视觉实验",
+        subtitle: "情绪板与提示词研究",
+        description:
+          "用来练习视觉方向、艺术指导与可控生成。",
       },
     ],
   },
   {
-    title: "Experience",
+    title: "经历",
     items: [
       {
-        period: "3 年",
-        title: "家教经验",
-        subtitle: "表达、沟通、拆解问题",
-        description: "长期面向不同学习者调整讲解方式，培养了清晰表达和需求理解能力。",
-      },
-      {
-        period: "2 年",
-        title: "设计表达 / 课程设计辅导",
-        subtitle: "内容梳理与讲述支持",
-        description: "帮助整理课程设计表达逻辑，但不代做作业，重点是思路拆解和版面建议。",
-      },
-      {
-        period: "3 年",
-        title: "摄影经验",
-        subtitle: "拍摄、后期与视觉叙事",
-        description: "持续积累画面控制、风格统一与主题表达能力。",
+        period: "2021 - Present",
+        title: "独立视觉实践",
+        subtitle: "摄影 / 版式 / 沟通",
+        description:
+          "长期练习观察、编辑和把粗糙想法整理成清晰结果。",
       },
     ],
   },
   {
-    title: "Awards / Others",
+    title: "奖项 / 其他",
     items: [
       {
-        period: "Placeholder",
-        title: "待补充",
-        subtitle: "后续可替换为奖项、证书、社团或额外项目",
-        description: "预留给你后续补充的个人荣誉、竞赛、证书或更多实践经历。",
+        period: "占位",
+        title: "后续补充",
+        subtitle: "奖项、证书、社团或其他实践",
+        description:
+          "等你有真实成果后，这一栏可以替换成正式内容。",
       },
     ],
   },
@@ -116,17 +253,17 @@ export const resumeSections = [
 export const contactItems = [
   {
     label: "邮箱",
-    value: "yourname@email.com",
-    href: "mailto:yourname@email.com",
+    value: contactEmail,
+    href: `mailto:${contactEmail}`,
   },
   {
-    label: "GitHub",
-    value: "github.com/yourname",
-    href: "https://github.com/yourname",
+    label: "站点",
+    value: "behance.net/yourname",
+    href: "https://www.behance.net",
   },
   {
-    label: "作品链接",
-    value: "Behance / 小红书 / Portfolio",
-    href: "https://www.behance.net/yourname",
+    label: "社媒",
+    value: "@yourname",
+    href: "https://www.instagram.com",
   },
 ] as const;
