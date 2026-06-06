@@ -11,7 +11,7 @@ export function ContactCTA() {
       <div className="relative overflow-hidden rounded-[28px] border border-[#0d0e0d] bg-panel-dark px-6 py-10 text-paper-strong sm:px-8 sm:py-12 lg:px-12 lg:py-14">
         <div className="max-w-3xl">
           <h2 className="max-w-2xl font-display text-[clamp(2.6rem,4.8vw,4.75rem)] leading-[0.94] text-paper-strong">
-            开放上海、杭州、青岛与远程方向的 6 个月实习机会。
+            定向求职青岛 AIGC / 视觉设计岗，支持远程，可稳定全职实习 6 个月。
           </h2>
 
           <p className="mt-5 max-w-2xl text-sm leading-7 text-paper/80 md:text-base">

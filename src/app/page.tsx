@@ -9,6 +9,7 @@ import { ScrollReveal } from "@/components/portfolio/scroll-reveal";
 import { SelectedWorks } from "@/components/portfolio/selected-works";
 import { Skills } from "@/components/portfolio/skills";
 import { Timeline } from "@/components/portfolio/timeline";
+import { SpatialWorksSection } from "@/sections/spatial-works";
 
 export default function HomePage() {
   return (
@@ -19,6 +20,7 @@ export default function HomePage() {
       <ProfileSnapshot />
       <FeaturedWebApp />
       <SelectedWorks />
+      <SpatialWorksSection />
       <PhotographyGallery />
       <Skills />
       <Timeline />

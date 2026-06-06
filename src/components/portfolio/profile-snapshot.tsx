@@ -8,8 +8,8 @@ export function ProfileSnapshot() {
       <SectionHeading
         index="01"
         label="简历概览"
-        title="风景园林背景与数字创作并行。"
-        description="把空间判断、视觉实践和产品思维放在同一页里，形成一个简洁的能力快照。"
+        title="风景园林出身，专注 AI + 视觉设计方向求职实习"
+        description="以风景园林塑造的空间把控、美学判断力为核心，深耕 AI 驱动的视觉设计，完整呈现适配设计、AIGC 实习的个人能力。"
       />
 
         <div className="grid gap-4 sm:grid-cols-2">

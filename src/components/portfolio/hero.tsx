@@ -33,7 +33,7 @@ export function Hero() {
             <div className="max-w-[34rem]">
               {heroServices.map((service) => (
                 <div key={service.label} className="overflow-hidden">
-                  <p className="font-display text-5xl leading-[0.9] text-ink sm:text-6xl md:text-6xl lg:text-7xl">
+                  <p className="font-display text-[2.7rem] leading-[0.9] text-ink sm:text-6xl md:text-6xl lg:text-7xl">
                     {service.label}
                   </p>
                 </div>
@@ -67,16 +67,15 @@ export function Hero() {
             <ArrowRight className="h-5 w-5 rotate-90" aria-hidden="true" />
           </a>
 
-          <div className="relative aspect-[4/3] overflow-hidden bg-paper-soft md:aspect-[1.23/1] lg:aspect-[1.58/1]">
+          <div className="relative aspect-[3/2] overflow-hidden bg-paper-soft">
             <Image
               src={heroPortrait}
               alt={heroPortraitAlt}
               fill
               priority
               sizes="(min-width: 1024px) 54vw, 100vw"
-              className="object-cover grayscale"
+              className="object-contain"
             />
-            <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.06),rgba(0,0,0,0.05))]" />
           </div>
 
           <div className="mt-3 flex items-center justify-between gap-4 border-t border-ink pt-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-ink-muted">

@@ -7,8 +7,8 @@ export function Skills() {
       <SectionHeading
         index="05"
         label="能力"
-        title="有意保持克制而清晰的能力清单。"
-        description="这些卡片不是装饰填充，而是让作品集能证明的事情变得可读。"
+        title="个人实操能力与技能"
+        description="全部技能落地于个人项目，可快速上手实习岗位日常工作。"
       />
 
       <div className="mt-12 grid gap-4 md:grid-cols-2 xl:grid-cols-4">

@@ -70,9 +70,9 @@ export const heroTickerItems = [
   "Content Strategy",
 ];
 
-export const heroPortrait = "/images/photography/group-13_warm-portraits_4.png";
+export const heroPortrait = "/images/hero-portrait.jpg";
 
-export const heroPortraitAlt = "暖色光线人像摄影拼贴";
+export const heroPortraitAlt = "廖光煜证件照肖像";
 
 export const heroCollage: CollageItem[] = [
   {
@@ -99,29 +99,29 @@ export const profileSnapshot: SnapshotCard[] = [
   {
     label: "教育",
     title: "风景园林",
-    detail: "本科阶段训练，形成空间与视觉基础。",
+    detail: "本科阶段系统学习空间规划、平面造景、色彩搭配，系统化打磨审美与造型逻辑，为视觉设计筑牢专业基础。",
   },
   {
     label: "经历",
     title: "视觉与内容策略",
-    detail: "AI 辅助创作、编辑式排版与沟通实践。",
+    detail: "多次落地全流程视觉项目，熟练运用 AIGC 工具赋能创意产出，精通版式设计、内容统筹、需求对接与跨方沟通。",
   },
   {
-    label: "目标城市",
-    title: "上海 / 杭州 / 青岛",
-    detail: "可在这些城市寻找实习与初级机会。",
+    label: "目标岗位",
+    title: "视觉设计、AIGC 应用实习生",
+    detail: "求职范围青岛，应聘视觉设计、AIGC 内容落地类实习岗位，6月底可到岗实习。",
   },
   {
     label: "兴趣",
-    title: "AIGC / 内容体验 / UI-UX",
-    detail: "把结构化思考和视觉叙事结合起来。",
+    title: "AIGC / Vibecoding / 摄影 / 运动",
+    detail: "持续钻研 AIGC 工业化创作与 Vibe Coding 实践，日常通过纪实摄影沉淀画面感知，坚持运动保障高效执行力。",
   },
 ];
 
 export const contactSummary =
-  "希望做一个安静、准确、可替换内容的作品集。";
+  "作品集为个人实操项目汇总，欢迎通过邮箱洽谈实习合作。";
 
-export const contactEmail = "your.email@example.com";
+export const contactEmail = "xiguayu-gg@outlook.com";
 
 export const contactLinks: ContactLink[] = [
   {

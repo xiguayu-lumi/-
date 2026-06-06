@@ -30,7 +30,7 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <a
             href="#contact"
-            className="group inline-flex shrink-0 items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-ink transition-colors hover:text-ink-muted"
+            className="group hidden shrink-0 items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-ink transition-colors hover:text-ink-muted sm:inline-flex"
           >
             联系
             <span className="relative inline-flex h-4 w-8 overflow-hidden">

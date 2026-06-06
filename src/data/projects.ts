@@ -89,20 +89,7 @@ export const selectedWorks: SelectedWork[] = [
     output: "情绪板、视觉方向、提示词迭代记录",
     tools: ["Midjourney", "Stable Diffusion", "ComfyUI"],
     mediaVariant: "photo",
-  },
-  {
-    id: "spatial-design-selected-works",
-    number: "02",
-    category: "空间设计精选作品",
-    title: "空间设计精选作品",
-    description:
-      "将专业训练中的空间逻辑转译为更清晰的展示语言，用于作品集与面试场景。",
-    role: "图示 / 展示 / 视觉整理",
-    output: "版式系统、图纸编排、展示页面",
-    tools: ["AutoCAD", "Photoshop", "Illustrator"],
-    mediaVariant: "panel",
-  },
-];
+  },];
 
 export const photographyCategories: PhotographyCategory[] = [
   {
@@ -266,24 +253,9 @@ export const projects: Project[] = [
     process: "提示词研究、材质实验与反复筛选。",
     outcome: "形成一套可复用的视觉方向系统。",
     images: [],
-  },
-  {
-    id: "spatial-design-selected-works",
-    title: selectedWorks[1].title,
-    category: selectedWorks[1].category,
-    year: "2024",
-    role: selectedWorks[1].role,
-    tools: selectedWorks[1].tools,
-    description: selectedWorks[1].description,
-    challenge: "把工作室成果转译成更清晰的展示页面。",
-    process: "网格控制、层级整理与顺序编排。",
-    outcome: "形成一套以后还能继续复用的展示语言。",
-    images: [],
-  },
-];
+  },];
 
 export const projectCategories = [
   "网页应用 / Vibecoding 项目",
   "AI 视觉实验",
-  "空间设计精选作品",
 ] as const;

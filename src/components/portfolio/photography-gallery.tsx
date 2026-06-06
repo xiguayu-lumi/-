@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowLeft, Images } from "lucide-react";
 import Image from "next/image";
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { SectionHeading } from "@/components/portfolio/section-heading";
 import { photographyCategories } from "@/data/projects";
 
@@ -30,6 +30,15 @@ export function PhotographyGallery() {
     photographyCategories.find((category) => category.id === activeCategoryId) ??
     null;
 
+  const expandedRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (activeCategoryId && expandedRef.current) {
+      const timeout = setTimeout(() => expandedRef.current!.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
+      return () => clearTimeout(timeout);
+    }
+  }, [activeCategoryId]);
+
   return (
     <section
       id="photography-gallery"
@@ -39,8 +48,8 @@ export function PhotographyGallery() {
       <SectionHeading
         index="04"
         label="摄影作品"
-        title="按人像、风光、建筑整理的影像档案。"
-        description="三类作品以卡片进入，展开后保留拼贴图的完整版式和视觉节奏。"
+        title="个人摄影作品集"
+        description="以人像、风光、建筑实拍积累视觉素养，相关审美能力反哺视觉设计与 AIGC 画面创作。"
       />
 
       <motion.div
@@ -105,6 +114,7 @@ export function PhotographyGallery() {
       {activeCategory ? (
         <motion.div
           key={activeCategory.id}
+          ref={expandedRef}
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.38, ease: [0.22, 1, 0.36, 1] }}

@@ -7,8 +7,8 @@ export function Timeline() {
       <SectionHeading
         index="06"
         label="时间线"
-        title="一条关于学习、实践与聚焦的简短路径。"
-        description="用时间线保留简历信息，同时避免变成密集表格。"
+        title="学业与实践成长履历"
+        description="以时间线梳理求学和实操经历，清晰呈现个人能力成长路径。"
       />
 
       <div className="relative mt-12 max-w-4xl">

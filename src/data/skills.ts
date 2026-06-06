@@ -8,25 +8,25 @@ export const skillCards: SkillCard[] = [
   {
     title: "AIGC 视觉流程",
     description:
-      "提示词迭代、图片筛选、风格控制与视觉概念探索。",
-    tools: ["Midjourney", "Stable Diffusion", "ComfyUI"],
+      "熟练优化提示词、筛选素材、把控画面风格，依托 AIGC 工具落地完整视觉创意。",
+    tools: ["ChatGPT", "STABLE DIFFUSION", "Flow"],
   },
   {
     title: "产品与界面思维",
     description:
-      "页面结构、用户流程、原型逻辑与 AI 辅助前端开发。",
-    tools: ["Figma", "React", "Tailwind CSS", "Cursor"],
+      "梳理页面架构、规划用户流程、制作原型，可借助 AI 辅助前端完成简易页面落地。",
+    tools: ["FIGMA", "Canva", "Stitch", "CURSOR"],
   },
   {
     title: "视觉叙事",
     description:
-      "摄影、海报设计、版式、氛围与内容封面设计。",
-    tools: ["Lightroom", "InDesign", "Photoshop"],
+      "依托摄影、海报、版式、封面设计实操，把控画面氛围，完成内容视觉表达。",
+    tools: ["LIGHTROOM", "INDESIGN", "PHOTOSHOP"],
   },
   {
     title: "内容与沟通",
     description:
-      "教学经验、用户理解、知识拆解与内容规划。",
-    tools: ["ChatGPT", "Notion", "Keynote"],
+      "擅长需求拆解、内容规划、方案梳理，具备内容输出与跨方协作经验。",
+    tools: ["CHATGPT", "Obsidian", "NoteBookLM"],
   },
 ];
