@@ -12,3 +12,6 @@ stitch_ai_visual_hybrid_portfolio (1)/
 微信图片_20260603150004_108921_26.jpg
 compress.ps1
 .vercel
+
+# Local Netlify folder
+.netlify
