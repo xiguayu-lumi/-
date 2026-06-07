@@ -35,7 +35,7 @@ export const brandName = "廖光煜";
 export const navItems: NavItem[] = [
   { label: "简介", href: "#profile" },
   { label: "项目", href: "#featured-web-app" },
-  { label: "作品", href: "#selected-works" },
+  { label: "作品", href: "#spatial-works" },
   { label: "能力", href: "#skills" },
   { label: "时间线", href: "#timeline" },
   { label: "联系", href: "#contact" },

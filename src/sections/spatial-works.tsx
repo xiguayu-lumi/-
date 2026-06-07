@@ -11,7 +11,7 @@ export function SpatialWorksSection() {
       className="reveal-section mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-8 lg:py-24"
     >
       <SectionHeading
-        index="02"
+        index="03"
         label="空间设计精选作品"
         title="空间设计精选作品"
         description="六个专业训练项目，涵盖景观、规划、建筑改造与生态设计。"

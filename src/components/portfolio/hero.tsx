@@ -59,9 +59,9 @@ export function Hero() {
 
         <div className="relative md:pt-7 lg:pt-9">
           <a
-            href="#selected-works"
+            href="#spatial-works"
             className="absolute -left-2 top-4 z-30 hidden items-center gap-1 text-[18px] font-semibold text-ink md:flex"
-            aria-label="跳转到精选作品"
+            aria-label="跳转到空间设计作品"
           >
             <ArrowRight className="h-5 w-5 rotate-90" aria-hidden="true" />
             <ArrowRight className="h-5 w-5 rotate-90" aria-hidden="true" />

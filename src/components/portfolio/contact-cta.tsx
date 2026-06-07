@@ -54,7 +54,7 @@ export function ContactCTA() {
               <ArrowRight className="h-4 w-4" />
             </a>
             <a
-              href="#selected-works"
+              href="#spatial-works"
               className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 text-[11px] uppercase tracking-[0.22em] text-paper-strong transition-colors hover:bg-white/10"
             >
               查看项目

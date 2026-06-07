@@ -6,7 +6,6 @@ import { Navbar } from "@/components/portfolio/navbar";
 import { PhotographyGallery } from "@/components/portfolio/photography-gallery";
 import { ProfileSnapshot } from "@/components/portfolio/profile-snapshot";
 import { ScrollReveal } from "@/components/portfolio/scroll-reveal";
-import { SelectedWorks } from "@/components/portfolio/selected-works";
 import { Skills } from "@/components/portfolio/skills";
 import { Timeline } from "@/components/portfolio/timeline";
 import { SpatialWorksSection } from "@/sections/spatial-works";
@@ -19,7 +18,6 @@ export default function HomePage() {
       <Hero />
       <ProfileSnapshot />
       <FeaturedWebApp />
-      <SelectedWorks />
       <SpatialWorksSection />
       <PhotographyGallery />
       <Skills />
