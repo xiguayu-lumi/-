@@ -1,5 +1,5 @@
-import { ArrowRight, Mail } from "lucide-react";
-import { contactEmail, contactLinks, contactSummary } from "@/data/profile";
+import { Mail } from "lucide-react";
+import { contactEmail, contactSummary } from "@/data/profile";
 
 export function ContactCTA() {
   return (
@@ -31,36 +31,6 @@ export function ContactCTA() {
             </a>
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-3">
-            {contactLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
-                className="rounded-full border border-white/20 px-4 py-2 text-[11px] uppercase tracking-[0.2em] text-paper-strong transition-colors hover:bg-white/10"
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
-
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={`mailto:${contactEmail}`}
-              className="inline-flex items-center gap-2 rounded-full bg-paper-strong px-5 py-3 text-[11px] uppercase tracking-[0.22em] text-black transition-colors hover:bg-paper"
-            >
-              联系我
-              <ArrowRight className="h-4 w-4" />
-            </a>
-            <a
-              href="#spatial-works"
-              className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 text-[11px] uppercase tracking-[0.22em] text-paper-strong transition-colors hover:bg-white/10"
-            >
-              查看项目
-              <ArrowRight className="h-4 w-4" />
-            </a>
-          </div>
         </div>
 
         <div className="pointer-events-none absolute -right-32 -bottom-32 h-[520px] w-[520px] rounded-full border border-white/10 opacity-80" />
